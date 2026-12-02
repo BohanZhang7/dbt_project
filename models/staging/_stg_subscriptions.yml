@@ -1,0 +1,28 @@
+version: 2
+models:
+  - name: stg_subscriptions
+    description: "One row per subscription. MRR has fixed decimal precision."
+    columns:
+      - name: subscription_id
+        data_tests:
+          # A duplicate subscription could inflate MRR and make the snapshot key ambiguous.
+          - unique
+          # Missing IDs prevent dbt from linking snapshot versions to a subscription.
+          - not_null
+      - name: account_id
+        data_tests:
+          # Subscriptions without an account cannot contribute to account revenue.
+          - not_null
+          # An orphan subscription would drop out of account revenue reporting.
+          - relationships:
+              arguments:
+                to: ref('stg_accounts')
+                field: account_id
+      - name: status
+        data_tests:
+          # Missing status makes active revenue unknown and would be counted as zero.
+          - not_null
+          # Unexpected status would silently drop subscription revenue from active MRR.
+          - accepted_values:
+              arguments:
+                values: [active, churned]

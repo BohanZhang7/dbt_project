@@ -1,0 +1,14 @@
+20:39:22  Running with dbt=1.10.15
+20:39:23  Registered adapter: duckdb=1.9.6
+20:39:23  Found 8 models, 23 data tests, 4 seeds, 1 snapshot, 4 sources, 473 macros
+20:39:23  
+20:39:23  Concurrency: 1 threads (target='dev')
+20:39:23  
+20:39:23  1 of 1 START snapshot main_snapshots.subscription_history ...................... [RUN]
+20:39:23  1 of 1 OK snapshotted main_snapshots.subscription_history ...................... [OK in 0.08s]
+20:39:23  
+20:39:23  Finished running 1 snapshot in 0 hours 0 minutes and 0.26 seconds (0.26s).
+20:39:23  
+20:39:23  Completed successfully
+20:39:23  
+20:39:23  Done. PASS=1 WARN=0 ERROR=0 SKIP=0 NO-OP=0 TOTAL=1

@@ -1,0 +1,28 @@
+20:39:19  Running with dbt=1.10.15
+20:39:20  Registered adapter: duckdb=1.9.6
+20:39:20  Found 8 models, 23 data tests, 4 seeds, 1 snapshot, 4 sources, 473 macros
+20:39:20  
+20:39:20  Concurrency: 1 threads (target='dev')
+20:39:20  
+20:39:20  1 of 8 START sql view model main.stg_accounts .................................. [RUN]
+20:39:20  1 of 8 OK created sql view model main.stg_accounts ............................. [OK in 0.05s]
+20:39:20  2 of 8 START sql view model main.stg_subscriptions ............................. [RUN]
+20:39:20  2 of 8 OK created sql view model main.stg_subscriptions ........................ [OK in 0.02s]
+20:39:20  3 of 8 START sql view model main.stg_tickets ................................... [RUN]
+20:39:20  3 of 8 OK created sql view model main.stg_tickets .............................. [OK in 0.02s]
+20:39:20  4 of 8 START sql view model main.stg_users ..................................... [RUN]
+20:39:20  4 of 8 OK created sql view model main.stg_users ................................ [OK in 0.02s]
+20:39:20  5 of 8 START sql view model main.int_ticket_resolution ......................... [RUN]
+20:39:20  5 of 8 OK created sql view model main.int_ticket_resolution .................... [OK in 0.02s]
+20:39:20  6 of 8 START sql view model main.int_account_activity .......................... [RUN]
+20:39:20  6 of 8 OK created sql view model main.int_account_activity ..................... [OK in 0.02s]
+20:39:20  7 of 8 START sql table model main.fct_tickets .................................. [RUN]
+20:39:20  7 of 8 OK created sql table model main.fct_tickets ............................. [OK in 0.04s]
+20:39:20  8 of 8 START sql table model main.dim_account .................................. [RUN]
+20:39:20  8 of 8 OK created sql table model main.dim_account ............................. [OK in 0.03s]
+20:39:20  
+20:39:20  Finished running 2 table models, 6 view models in 0 hours 0 minutes and 0.40 seconds (0.40s).
+20:39:20  
+20:39:20  Completed successfully
+20:39:20  
+20:39:20  Done. PASS=8 WARN=0 ERROR=0 SKIP=0 NO-OP=0 TOTAL=8

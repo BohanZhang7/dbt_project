@@ -1,0 +1,4 @@
+version: 2
+models:
+  - name: int_ticket_resolution
+    description: "One row per ticket with elapsed hours. Open tickets have null resolution hours."

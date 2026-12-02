@@ -1,0 +1,10 @@
+version: 2
+snapshots:
+  - name: subscription_history
+    relation: ref('stg_subscriptions')
+    description: One row per observed subscription version. Validity starts when dbt observes the version.
+    config:
+      schema: snapshots
+      unique_key: subscription_id
+      strategy: check
+      check_cols: [plan, seats, monthly_recurring_revenue, status, account_id]

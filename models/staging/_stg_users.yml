@@ -1,0 +1,18 @@
+version: 2
+models:
+  - name: stg_users
+    description: "One row per user record. Role labels are normalized and missing login dates stay null."
+    columns:
+      - name: user_id
+        data_tests:
+          # A repeated user would inflate the account user count.
+          - unique
+      - name: account_id
+        data_tests:
+          # Users without an account would disappear from account counts.
+          - not_null
+          # Orphan users would disappear when counts join to accounts.
+          - relationships:
+              arguments:
+                to: ref('stg_accounts')
+                field: account_id

@@ -1,0 +1,18 @@
+version: 2
+sources:
+  - name: clouddesk_raw
+    schema: "{{ target.schema }}_raw"
+    description: Original CloudDesk CSV files loaded by dbt seed.
+    tables:
+      - name: accounts
+        identifier: mp2_accounts
+        description: One row per account profile.
+      - name: subscriptions
+        identifier: mp2_subscriptions
+        description: One row per subscription.
+      - name: users
+        identifier: mp2_users
+        description: One row per user record.
+      - name: tickets
+        identifier: mp2_tickets
+        description: One row per support ticket.

@@ -1,0 +1,58 @@
+20:39:25  Running with dbt=1.10.15
+20:39:26  Registered adapter: duckdb=1.9.6
+20:39:26  Found 8 models, 23 data tests, 4 seeds, 1 snapshot, 4 sources, 473 macros
+20:39:26  
+20:39:26  Concurrency: 1 threads (target='dev')
+20:39:26  
+20:39:26  1 of 23 START test accepted_values_fct_tickets_status__open__closed__resolved .. [RUN]
+20:39:26  1 of 23 PASS accepted_values_fct_tickets_status__open__closed__resolved ........ [PASS in 0.03s]
+20:39:26  2 of 23 START test accepted_values_stg_subscriptions_status__active__churned ... [RUN]
+20:39:26  2 of 23 PASS accepted_values_stg_subscriptions_status__active__churned ......... [PASS in 0.01s]
+20:39:26  3 of 23 START test accepted_values_stg_tickets_priority__low__medium__high__urgent  [RUN]
+20:39:26  3 of 23 PASS accepted_values_stg_tickets_priority__low__medium__high__urgent ... [PASS in 0.01s]
+20:39:26  4 of 23 START test not_null_dim_account_account_id ............................. [RUN]
+20:39:26  4 of 23 PASS not_null_dim_account_account_id ................................... [PASS in 0.01s]
+20:39:26  5 of 23 START test not_null_fct_tickets_account_id ............................. [RUN]
+20:39:26  5 of 23 PASS not_null_fct_tickets_account_id ................................... [PASS in 0.01s]
+20:39:26  6 of 23 START test not_null_fct_tickets_opened_at .............................. [RUN]
+20:39:26  6 of 23 PASS not_null_fct_tickets_opened_at .................................... [PASS in 0.01s]
+20:39:26  7 of 23 START test not_null_fct_tickets_status ................................. [RUN]
+20:39:26  7 of 23 PASS not_null_fct_tickets_status ....................................... [PASS in 0.01s]
+20:39:26  8 of 23 START test not_null_fct_tickets_ticket_id .............................. [RUN]
+20:39:26  8 of 23 PASS not_null_fct_tickets_ticket_id .................................... [PASS in 0.01s]
+20:39:26  9 of 23 START test not_null_stg_accounts_account_id ............................ [RUN]
+20:39:26  9 of 23 PASS not_null_stg_accounts_account_id .................................. [PASS in 0.01s]
+20:39:26  10 of 23 START test not_null_stg_subscriptions_account_id ...................... [RUN]
+20:39:26  10 of 23 PASS not_null_stg_subscriptions_account_id ............................ [PASS in 0.01s]
+20:39:26  11 of 23 START test not_null_stg_subscriptions_status .......................... [RUN]
+20:39:26  11 of 23 PASS not_null_stg_subscriptions_status ................................ [PASS in 0.01s]
+20:39:26  12 of 23 START test not_null_stg_subscriptions_subscription_id ................. [RUN]
+20:39:26  12 of 23 PASS not_null_stg_subscriptions_subscription_id ....................... [PASS in 0.01s]
+20:39:26  13 of 23 START test not_null_stg_users_account_id .............................. [RUN]
+20:39:26  13 of 23 PASS not_null_stg_users_account_id .................................... [PASS in 0.01s]
+20:39:26  14 of 23 START test relationships_fct_tickets_account_id__account_id__ref_dim_account_  [RUN]
+20:39:26  14 of 23 PASS relationships_fct_tickets_account_id__account_id__ref_dim_account_  [PASS in 0.02s]
+20:39:26  15 of 23 START test relationships_stg_subscriptions_account_id__account_id__ref_stg_accounts_  [RUN]
+20:39:26  15 of 23 PASS relationships_stg_subscriptions_account_id__account_id__ref_stg_accounts_  [PASS in 0.01s]
+20:39:26  16 of 23 START test relationships_stg_users_account_id__account_id__ref_stg_accounts_  [RUN]
+20:39:26  16 of 23 PASS relationships_stg_users_account_id__account_id__ref_stg_accounts_  [PASS in 0.01s]
+20:39:26  17 of 23 START test ticket_resolution_matches_status ........................... [RUN]
+20:39:26  17 of 23 PASS ticket_resolution_matches_status ................................. [PASS in 0.01s]
+20:39:26  18 of 23 START test unique_dim_account_account_id .............................. [RUN]
+20:39:26  18 of 23 PASS unique_dim_account_account_id .................................... [PASS in 0.01s]
+20:39:26  19 of 23 START test unique_fct_tickets_ticket_id ............................... [RUN]
+20:39:26  19 of 23 PASS unique_fct_tickets_ticket_id ..................................... [PASS in 0.01s]
+20:39:26  20 of 23 START test unique_stg_accounts_account_id ............................. [RUN]
+20:39:26  20 of 23 PASS unique_stg_accounts_account_id ................................... [PASS in 0.02s]
+20:39:26  21 of 23 START test unique_stg_subscriptions_subscription_id ................... [RUN]
+20:39:26  21 of 23 PASS unique_stg_subscriptions_subscription_id ......................... [PASS in 0.01s]
+20:39:26  22 of 23 START test unique_stg_tickets_ticket_id ............................... [RUN]
+20:39:26  22 of 23 PASS unique_stg_tickets_ticket_id ..................................... [PASS in 0.01s]
+20:39:26  23 of 23 START test unique_stg_users_user_id ................................... [RUN]
+20:39:26  23 of 23 PASS unique_stg_users_user_id ......................................... [PASS in 0.01s]
+20:39:26  
+20:39:26  Finished running 23 data tests in 0 hours 0 minutes and 0.49 seconds (0.49s).
+20:39:26  
+20:39:26  Completed successfully
+20:39:26  
+20:39:26  Done. PASS=23 WARN=0 ERROR=0 SKIP=0 NO-OP=0 TOTAL=23

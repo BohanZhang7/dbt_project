@@ -1,0 +1,15 @@
+version: 2
+models:
+  - name: stg_tickets
+    description: "One row per ticket. Status and priority are lowercased. Missing closure stays null."
+    columns:
+      - name: ticket_id
+        data_tests:
+          # Duplicate tickets would inflate volume and bias average resolution time.
+          - unique
+      - name: priority
+        data_tests:
+          # Unrecognized priorities would split support workload groups.
+          - accepted_values:
+              arguments:
+                values: [low, medium, high, urgent]

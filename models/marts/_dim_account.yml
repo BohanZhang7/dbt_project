@@ -1,0 +1,11 @@
+version: 2
+models:
+  - name: dim_account
+    description: "Account dimension with current counts and active monthly recurring revenue. Do not sum metrics after joining to multiple tickets."
+    columns:
+      - name: account_id
+        data_tests:
+          # Duplicate mart account keys would multiply support tickets in BI joins.
+          - unique
+          # Every mart account must have a joinable ID.
+          - not_null

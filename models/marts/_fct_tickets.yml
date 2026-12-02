@@ -1,0 +1,32 @@
+version: 2
+models:
+  - name: fct_tickets
+    description: "One row per support ticket. Count tickets with ticket_count and average resolution_hours over closed tickets."
+    columns:
+      - name: ticket_id
+        data_tests:
+          # Two fact rows for one ticket inflate volume.
+          - unique
+          # A missing ticket ID prevents tracing a fact back to support.
+          - not_null
+      - name: account_id
+        data_tests:
+          # A ticket without an account cannot be assigned to a customer.
+          - not_null
+          # Orphan tickets would be excluded from account-level reporting.
+          - relationships:
+              arguments:
+                to: ref('dim_account')
+                field: account_id
+      - name: status
+        data_tests:
+          # Missing status hides tickets from backlog and closure metrics.
+          - not_null
+          # Unexpected statuses fall outside defined backlog and closure metrics.
+          - accepted_values:
+              arguments:
+                values: [open, closed, resolved]
+      - name: opened_at
+        data_tests:
+          # Missing opening time prevents ticket trend and elapsed-time reporting.
+          - not_null
